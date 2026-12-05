@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="127" height="20" role="img" aria-label="Built by: Mira Studio">
+<title>Built by: Mira Studio</title>
+<g shape-rendering="crispEdges">
+<rect width="52" height="20" fill="#555"/>
+<rect x="52" width="75" height="20" fill="#3447F5"/>
+</g>
+<g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="110">
+<text x="260" y="140" textLength="399" transform="scale(.1)">Built by</text>
+<text x="895" y="140" textLength="627" transform="scale(.1)">Mira Studio</text>
+</g>
+</svg>
